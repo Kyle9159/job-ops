@@ -15,6 +15,7 @@ data/
 
 # Extractor storage outputs and cached auth
 extractors/ukvisajobs/storage/
+orchestrator/storage/
 
 # OS files
 .DS_Store
